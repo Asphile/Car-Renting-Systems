@@ -1,0 +1,128 @@
+﻿ <%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="CarRentingSystems.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+  <title>DriveEasy - Car Rental System</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/bootstrap-icons.css" rel="stylesheet" />
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="css/StyleSheet1.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <header class="site-header">
+      <div class="container">
+          <div class="row">
+              <div class="col-lg-8 col-12 d-flex flex-wrap">
+                  <p class="d-flex me-4 mb-0">
+                      <i class="bi-geo-alt me-2"></i>
+                      123 Drive Street, Auto City, AC 12345
+                  </p>
+                  <p class="d-flex mb-0">
+                      <i class="bi-telephone me-2"></i>
+                      <a href="tel:1-800-DRIVE-EASY">
+                          1-800-DRIVE-EASY
+                      </a>
+                  </p>
+              </div>
+              <div class="col-lg-3 col-12 ms-auto d-lg-block d-none">
+                  <ul class="social-icon">
+                      <li class="social-icon-item">
+                          <a href="#" class="social-icon-link bi-facebook"></a>
+                      </li>
+                      <li class="social-icon-item">
+                          <a href="#" class="social-icon-link bi-twitter"></a>
+                      </li>
+                      <li class="social-icon-item">
+                          <a href="#" class="social-icon-link bi-instagram"></a>
+                      </li>
+                  </ul>
+              </div>
+          </div>
+      </div>
+  </header>
+  <form id="form1" runat="server">
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+      </form>
+         <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-12 mb-4">
+                    <h3>DriveEasy</h3>
+                    <p>Premium car rentals for every occasion. Experience the journey with DriveEasy.</p>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 mb-4">
+                    <h5 class="site-footer-title mb-3">Quick Links</h5>
+                    <ul class="footer-menu">
+                        <li class="footer-menu-item"><a href="#home" class="footer-menu-link">Home</a></li>
+                        <li class="footer-menu-item"><a href="#fleet" class="footer-menu-link">Our Fleet</a></li>
+                        <li class="footer-menu-item"><a href="#services" class="footer-menu-link">Services</a></li>
+                        <li class="footer-menu-item"><a href="#about" class="footer-menu-link">About Us</a></li>
+                        <li class="footer-menu-item"><a href="#contact" class="footer-menu-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 mb-4">
+                    <h5 class="site-footer-title mb-3">Services</h5>
+                    <ul class="footer-menu">
+                        <li class="footer-menu-item"><a href="#" class="footer-menu-link">Short Term Rentals</a></li>
+                        <li class="footer-menu-item"><a href="#" class="footer-menu-link">Long Term Rentals</a></li>
+                        <li class="footer-menu-item"><a href="#" class="footer-menu-link">Airport Services</a></li>
+                        <li class="footer-menu-item"><a href="#" class="footer-menu-link">Corporate Rentals</a></li>
+                        <li class="footer-menu-item"><a href="#" class="footer-menu-link">Luxury Vehicles</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <h5 class="site-footer-title mb-3">Contact Information</h5>
+                    <p class="text-white d-flex mb-2">
+                        <i class="bi-telephone me-2"></i>
+                        <a href="tel:1-800-DRIVE-EASY" class="site-footer-link">
+                            1-800-DRIVE-EASY
+                        </a>
+                    </p>
+                    <p class="text-white d-flex mb-2">
+                        <i class="bi-envelope me-2"></i>
+                        <a href="mailto:info@driveeasy.com" class="site-footer-link">
+                            info@driveeasy.com
+                        </a>
+                    </p>
+                    <p class="text-white d-flex mt-3">
+                        <i class="bi-geo-alt me-2"></i>
+                        123 Drive Street, Auto City, AC 12345
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="site-footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-md-7 col-12">
+                        <p class="copyright-text mb-0">Copyright © 2023 <a href="#">DriveEasy</a> Car Rentals</p>
+                    </div>
+                    <div class="col-lg-6 col-md-5 col-12 d-flex justify-content-center align-items-center mx-auto">
+                        <ul class="social-icon">
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link bi-facebook"></a>
+                            </li>
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link bi-twitter"></a>
+                            </li>
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link bi-instagram"></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
